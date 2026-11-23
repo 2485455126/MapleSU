@@ -1,8 +1,8 @@
 <div对齐="中心">
 
 <照片>
-<来源媒体="(preferres-color-scheme：深色)"srcset="docs/assets/brand/maplesu-dark.png">
-<IMGsrc="文档/资产/品牌/maplesu-light。PNG"alt="MapleSU"宽度="720">
+<来源媒体="(preferres-color-scheme：深色)"srcset="docs/assets/brand/maplesu-dark。PNG">
+<IMGsrc="文档/资产/品牌/maplesu-light.PNG"alt="MapleSU"宽度="720">
 </照片>
 
 ### 内核级掌控 · 双工作模式 · 真正的内核管理器
@@ -17,7 +17,7 @@ Ultra 以内核补丁实现 SU 授权，Normal 承载 KernelSU 模块生态；�
 
 **简体中文** · [英语](README.en.md) · [德语](README.de.md) · [Русский](README.ru.md)
 
-[文档](docs/README.md) · [架构](docs/架构.md) · [构建](docs/BUILD.md) · [SDK](docs/SDK.md) · [模块](docs/MODULES.md) · [贡献](contributing.md)
+[文档](docs/README.md) · [架构](docs/架构。钔) · [构建](docs/BUILD.md) · [SDK](docs/SDK.md) · [模块](docs/MODULES.md) · [贡献](contributing.md)
 
 </div>
 
@@ -63,14 +63,14 @@ MapleSU 面向 Android 12 及以上的 ARM64 设备。构建与集成要求见[�
 - 按 KMI 选择 LKM，经 KernelSU 安装路径准备 boot 镜像
 - 沿用 KernelSU 的超级用户、模块与设置接口
 
-</td>
-</tr>
-</table>
+</TD>
+</TR>
+</桌子>  
 
 两种模式共用同一套管理界面，安装与运行路径各自独立：
 
 <!-- 表格标签的汉字之间以 &#8288;（Word Joiner）连接，避免 GitHub 把短标签逐字折行。 -->
-| | MapleSU Ultra | MapleSU Normal |
+| |卡尔斯曼:|卡尔斯曼:|
 | --- | --- | --- |
 | 架&#8288;构 | 内核补丁 SU：按目标内核生成补丁，运行时授权与原生模块接入 | KernelSU 内核实现，配合专门的 `ksud` 集成 |
 | 安&#8288;装 | 在设备端修补并重建现有 boot 内核 | KMI 匹配的 LKM 与 boot 镜像 ramdisk 准备 |
@@ -81,29 +81,29 @@ MapleSU 面向 Android 12 及以上的 ARM64 设备。构建与集成要求见[�
 
 ### 从内核到应用
 
-<table>
-<tr>
-<td 宽度="50%" valign="顶部">
+<桌面>
+<TR>
+<TD宽度="50%"valign="顶部">
 <b>精简的 Ultra 核心</b><br>
 零模块下，0 可见 SELinux 策略修改、0 挂载，SELinux 全局保持 Enforcing。模块策略与模块挂载按你启用的功能单独管理。
 </TD>
-<TD宽度="50%" valign="顶部">
+<TD宽度="50%"valign="顶部">
 <b>从内核层消除特征</b><br>
 不依赖表层伪装：策略修改与挂载带来的侧信道特征，在内核层面消除。
 </TD>
 </TR>
 <TR>
-<TD宽度="50%" valign="顶部">
+<TD宽度="50%"valign="顶部">
 <b>设备端内核准备</b><br>
 Ultra 针对目标内核解析补丁位置、核对补丁记录，并记录输入与输出摘要，重建 boot 镜像。
-</td>
-<td width="50%" valign="top">
+</TD>
+<TD宽度="50%"valign="顶部">
 <b>为恢复而设计的安装</b><br>
 镜像准备与分区写入分阶段进行：预检、备份、日志、同步写入与读回校验；恢复依赖保留的日志与原始数据。
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+</TD>
+</TR>
+<TR>
+<TD宽度="50%"valign="顶部">
 <b>动态应用授权</b><br>
 按应用授予与撤销 Root。支持的后端在写入后读回授权表，并在开机时恢复已有授权；应用 SDK 建立会话前校验调用方的真实 UID 与应用身份。
 </td>
