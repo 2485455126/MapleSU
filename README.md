@@ -33,7 +33,7 @@ MapleSU 面向 Android 12 及以上的 ARM64 设备。构建与集成要求见[�
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top"> 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/brand/ultra-dark.png">
