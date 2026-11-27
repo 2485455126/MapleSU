@@ -1,29 +1,29 @@
-<div align="center">
+<div对齐="中心">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/brand/maplesu-dark.png">
-  <img src="docs/assets/brand/maplesu-light.png" alt="MapleSU" width="720">
-</picture>
+<照片>
+<来源媒体="(preferres-color-scheme：深色)"srcset="docs/assets/brand/maplesu-dark.png">
+<IMGsrc="文档/资产/品牌/maplesu-light。PNG"alt="MapleSU"宽度="720">
+</照片>
 
 ### 内核级掌控 · 双工作模式 · 真正的内核管理器
 
-Ultra 以内核补丁实现 SU 授权，Normal 承载 KernelSU 模块生态；两种模式共用一个管理器，按需切换。
+ultra以内核补丁实现SU授权，正常的承载KernelSU模块生态；两种模式共用一个管理器，按需切换。
 
-[![Android 12+](https://img.shields.io/badge/Android-12%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#兼容性)
+[![Android12+](https://img.shields.io/badge/Android-12%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#兼容性)
 [![ARM64](https://img.shields.io/badge/ABI-arm64--v8a-57606A?style=flat-square)](#兼容性)
-[![GKI 5.10–6.18](https://img.shields.io/badge/GKI-5.10%E2%80%936.18-F58B55?style=flat-square&logo=linux&logoColor=white)](#兼容性)
-[![GPL-3.0-or-later](https://img.shields.io/badge/License-GPL--3.0--or--later-8B5CF6?style=flat-square)](LICENSE)
-[![Telegram](https://img.shields.io/badge/Telegram-@KernelMapleSU-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/KernelMapleSU)
+[![GKI5.10-6.18](https://img.shields.io/badge/GKI-5.10%E2%80%936.18-F58B55?style=flat-square&logo=linux&logoColor=white)](#兼容性)
+[![GPL-3.0-或更高版本](https://img.shields.io/badge/License-GPL--3.0--or--later-8B5CF6?style=flat-square)](许可证)
+[![电报](https://img.shields.io/badge/Telegram-@KernelMapleSU-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/KernelMapleSU)
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [英语](README.en.md)
 
-[文档](docs/README.md) · [架构](docs/ARCHITECTURE.md) · [构建](docs/BUILD.md) · [SDK](docs/SDK.md) · [模块](docs/MODULES.md) · [贡献](CONTRIBUTING.md)
+[文档](docs/README.md) · [架构](docs/架构。钔) · [构建](docs/BUILD.md) · [SDK](docs/SDK.md) · [模块](docs/MODULES.md) · [贡献](contributing.md)
 
 </div>
 
-## MapleSU
+##MapleSU
 
-MapleSU 将内核级 Root、应用授权与模块管理整合进同一个 Android 管理器。**Ultra** 走内核补丁路线：在设备端为当前内核生成补丁、重建 boot 镜像，并由专用 SU 运行时完成授权；**Normal** 集成 KernelSU 的内核实现与模块生态。两种模式共享可定制的 Material / Miuix 界面，切换在管理器内完成。
+MapleSU 将内核级 Root、应用授权与模块管理整合进同一个 Android 管理器。**超级** 走内核补丁路线：在设备端为当前内核生成补丁、重建 boot 镜像，并由专用 SU 运行时完成授权；**正常** 集成 KernelSU 的内核实现与模块生态。两种模式共享可定制的 Material / Miuix 界面，切换在管理器内完成。
 
 MapleSU 面向 Android 12 及以上的 ARM64 设备。构建与集成要求见[构建指南](docs/BUILD.md)。
 
@@ -31,16 +31,16 @@ MapleSU 面向 Android 12 及以上的 ARM64 设备。构建与集成要求见[�
 
 ### 双工作模式
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<桌面> 
+<TR>
+<TD宽度="50%"valign="顶部">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/brand/ultra-dark.png">
-  <img src="docs/assets/brand/ultra-light.png" alt="MapleSU Ultra" width="100%">
-</picture>
+<照片>
+  <来源媒体="(preferres-color-scheme：深色)" srcset="文档/资产/品牌/ultra-dark.png">
+<IMGsrc="文档/资产/品牌/ultra-light.png"alt="MapleSU Ultra"宽度="100%">
+</照片>
 
-**MapleSU Ultra** · 内核补丁 SU
+**MapleSU Ultra**·内核补丁SU
 
 - 对内核进行补丁，实现 SU 授权，内核方案由 MapleSU 维护
 - 零模块下，0 可见 SELinux 策略修改、0 挂载，全局保持 Enforcing
@@ -48,15 +48,15 @@ MapleSU 面向 Android 12 及以上的 ARM64 设备。构建与集成要求见[�
 - 在设备端为当前内核生成补丁并重建 boot 镜像
 - 运行 KSU 风格脚本模块，兼容 Ultra 原生模块
 
-</td>
-<td width="50%" valign="top">
+</TD>
+<TD宽度="50%"valign="顶部">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/brand/normal-dark.png">
-  <img src="docs/assets/brand/normal-light.png" alt="MapleSU Normal" width="100%">
-</picture>
+<照片>
+<来源媒体="(preferres-color-scheme：深色)"srcset="docs/assets/brand/normal-dark.png">
+<IMGsrc="文档/资产/品牌/普通照明.PNG"alt="MapleSU正常"宽度="100%">
+</照片>
 
-**MapleSU Normal** · KernelSU 内核实现
+**MapleSU Normal**实现的核心
 
 - 以 KernelSU 作为底层实现，接入 KSU 模块生态
 - KSU 模块沿用原有的 `ksud` 生命周期安装与运行
@@ -83,11 +83,11 @@ MapleSU 面向 Android 12 及以上的 ARM64 设备。构建与集成要求见[�
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td 宽度="50%" valign="顶部">
 <b>精简的 Ultra 核心</b><br>
 零模块下，0 可见 SELinux 策略修改、0 挂载，SELinux 全局保持 Enforcing。模块策略与模块挂载按你启用的功能单独管理。
-</td>
-<td width="50%" valign="top">
+</TD>
+<TD宽度="50%" valign="顶部">
 <b>从内核层消除特征</b><br>
 不依赖表层伪装：策略修改与挂载带来的侧信道特征，在内核层面消除。
 </td>
